@@ -1,0 +1,31 @@
+{
+  "name": "figma-slack-bot",
+  "version": "1.0.0",
+  "description": "A figma-slack bot to streamline statuses between design team and developers",
+  "license": "ISC",
+  "author": "Cameron Stanley",
+  "type": "module",
+  "main": "src/server.ts",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "trigger:dev": "npx trigger.dev@latest dev",
+    "build": "tsc",
+    "start": "node dist/server.ts",
+    "lint": "biome lint ./src",
+    "format": "biome format ./src --write",
+    "check": "biome check ./src"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.105.0",
+    "@trigger.dev/sdk": "^4.4.6",
+    "dotenv": "^17.4.2",
+    "pg": "^8.22.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.1",
+    "@types/node": "^26.0.0",
+    "@types/pg": "^8.20.0",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
